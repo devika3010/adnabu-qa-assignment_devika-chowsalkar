@@ -1,0 +1,15 @@
+Execution Report
+
+Execution Date: 12-May-2026
+
+Scenario:
+Search product and add to cart successfully
+
+Status:
+PASS
+
+Browser:
+Google Chrome
+
+Remarks:
+Automation executed successfully.
